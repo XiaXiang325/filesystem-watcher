@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.svg" width="160" alt="Filesystem Watcher">
+</p>
+
 [![CI](https://github.com/filesystem-watcher/filesystem-watcher/actions/workflows/ci.yml/badge.svg)](https://github.com/filesystem-watcher/filesystem-watcher/actions/workflows/ci.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.filesystem-watcher/filesystem-watcher)](https://central.sonatype.com/artifact/io.github.filesystem-watcher/filesystem-watcher)
 [![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=filesystem-watcher_filesystem-watcher&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=filesystem-watcher_filesystem-watcher)
