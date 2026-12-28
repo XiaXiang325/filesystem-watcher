@@ -53,6 +53,7 @@ Push a tag `vX.Y.Z`. GitHub Actions publishes version `X.Y.Z` to Maven Central.
 ### Unreleased
 1. A file that disappears before its file-type check is skipped instead of logged as `ERROR`.
 1. Thread names are unique when threads are created concurrently.
+1. A monitor can be started again after `stopWatching()`, and stopping one that never started does nothing.
 
 ### 1.0.0
 1. Runs on Java 8 and newer. This is the last release supporting Java 8.
