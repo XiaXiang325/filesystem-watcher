@@ -46,7 +46,7 @@ as the previous one may not be reported as `MODIFIED`. Java 10 and newer don't h
 
 ## Releasing
 
-Push a tag `vX.Y.Z`. GitHub Actions publishes version `X.Y.Z` to Maven Central.
+Push a tag `vX.Y.Z`. GitHub Actions runs the full test matrix and, if it passes, publishes version `X.Y.Z` to Maven Central.
 
 ## Changelog
 
