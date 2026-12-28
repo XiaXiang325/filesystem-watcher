@@ -6,17 +6,17 @@ import org.slf4j.LoggerFactory;
 
 import java.lang.Thread.UncaughtExceptionHandler;
 import java.util.concurrent.ThreadFactory;
+import java.util.concurrent.atomic.AtomicLong;
 
 @RequiredArgsConstructor
 public class FilesystemMonitorThreadFactory implements ThreadFactory {
 
     private final String threadName;
-    private long counter = 0;
+    private final AtomicLong counter = new AtomicLong();
 
     @Override
     public Thread newThread(Runnable runnable) {
-        Thread thread = new Thread(runnable, threadName + "-" + counter);
-        counter++;
+        Thread thread = new Thread(runnable, threadName + "-" + counter.getAndIncrement());
         thread.setUncaughtExceptionHandler(createExceptionHandler(runnable));
         return thread;
     }
